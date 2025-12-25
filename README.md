@@ -1,0 +1,2 @@
+# Reading-Bank-of-Baroda-CSV-data-plotting-Candlestick-patterns-using-Python
+In this task, you will read data from a Bank of Baroda CSV file and plot the Candlestick pattern using Python. You will use the pandas library to read the CSV file, preprocess the data, and the plotly library to create the Candlestick plot. This task will help you understand how to work with financial data and visualize stock market patterns.
